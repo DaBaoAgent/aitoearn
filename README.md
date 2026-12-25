@@ -1,6 +1,6 @@
 # AiToEarn 项目档案
 
-最后更新：2026-12-24 ｜ 维护：Aitoearn Bot
+GitHub 仓库：https://github.com/DaBaoAgent/aitoearn ｜ 最后更新：2026-12-24 ｜ 维护：Aitoearn Bot
 
 ## 是什么
 
